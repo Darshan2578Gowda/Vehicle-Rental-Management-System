@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    font-family: var(--font-sans);
+    background-color: #090d0e;
+    color: #eef3f4;
+  }
+
+  body {
+    min-height: 100vh;
+    background-color: #090d0e;
+    background-image:
+      radial-gradient(ellipse 85% 38% at 50% -10%, rgba(35, 211, 180, 0.14), transparent 68%),
+      radial-gradient(ellipse 48% 28% at 88% 4%, rgba(16, 128, 108, 0.08), transparent 70%);
+    background-attachment: fixed;
+  }
+
+  button:not(:disabled),
+  a[href],
+  select:not(:disabled) {
+    cursor: pointer;
+  }
+
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  button:focus-visible {
+    outline: 2px solid #23d3b4;
+    outline-offset: 1px;
+  }
+
+  select option {
+    background-color: #13191d;
+    color: #eef3f4;
+  }
+
+  ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #0d1214;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #263137;
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #36464e;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Draftline",
+  "description": "Visual website builder with curated editorial templates, live style controls, responsive preview, and standalone HTML export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
